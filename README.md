@@ -8,7 +8,7 @@ Modules *Budget* et *Autres cycles* à venir avec le financement.
 
 ## Stack technique
 
-- **React 19** + **Vite** — build ultra-rapide, zéro backend requis pour démarrer
+- **React 18** + **Vite** — build ultra-rapide, zéro backend requis pour démarrer
 - **react-router-dom** (`HashRouter`) — compatible nativement avec GitHub Pages
   (pas de configuration serveur nécessaire, pas de 404 au rafraîchissement)
 - **localStorage** — les données restent sur l'appareil de l'utilisateur (aucun
