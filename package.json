@@ -2,20 +2,23 @@
   "name": "cadence-saas",
   "private": true,
   "version": "0.1.0",
-  "homepage": "https://github.com/seeker-aijnwj/cadence-saas",
   "type": "module",
+  "homepage": "https://seeker-aijnwj.github.io/cadence-saas/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
   },
   "dependencies": {
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-router-dom": "^6.26.0"
+    "firebase": "^12.1.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.1",
-    "vite": "^5.4.0"
+    "@vitejs/plugin-react": "^4.7.0",
+    "gh-pages": "^6.3.0",
+    "vite": "^7.1.2"
   }
 }
